@@ -1,9 +1,12 @@
-public class Table extends Element {
-    private final String info;
-    public Table(String info) { this.info = info; }
+public class Table implements Element {
+    private String title;
+
+    public Table(String title) {
+        this.title = title;
+    }
 
     @Override
     public void print() {
-        System.out.println("Table: " + info);
+        System.out.println("Table with title: " + title);
     }
 }
